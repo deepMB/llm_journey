@@ -1,0 +1,27 @@
+# Core Hugging Face LLM Fine-Tuning Stack
+# Note: For CUDA GPU acceleration on your RTX 3050, install PyTorch with CUDA first:
+# pip install torch --index-url https://download.pytorch.org/whl/cu124
+
+transformers>=4.48.0
+datasets>=3.2.0
+peft>=0.14.0
+trl>=0.14.0
+accelerate>=1.3.0
+tokenizers>=0.21.0
+safetensors>=0.4.5
+
+# Quantization (for QLoRA 4-bit)
+bitsandbytes>=0.45.0; sys_platform != "win32"
+# On Windows, install bitsandbytes via: pip install bitsandbytes
+
+# Data processing & utilities
+psutil>=6.0.0
+numpy>=1.26.0
+scipy>=1.12.0
+matplotlib>=3.8.0
+tqdm>=4.66.0
+
+# Jupyter environment
+jupyter>=1.0.0
+ipykernel>=6.29.0
+notebook>=7.0.0
